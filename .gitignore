@@ -1,0 +1,23 @@
+node_modules/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!.env.fastmcp.example
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs and runtime artifacts
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*

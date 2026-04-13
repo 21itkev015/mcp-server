@@ -1,0 +1,8 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+logs
+.venv
+__pycache__
+.env
