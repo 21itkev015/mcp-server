@@ -52,10 +52,12 @@ def load_settings() -> Settings:
             "Set MCP_API_KEYS or MCP_API_KEY."
         )
 
+    port_value = (os.getenv("MCP_PORT") or os.getenv("PORT") or "3000").strip()
+
     return Settings(
         env_path=env_path,
         mongo_uri=mongo_uri,
-        mcp_port=int(os.getenv("MCP_PORT", "3000")),
+        mcp_port=int(port_value),
         auth_required=auth_required,
         api_keys=api_keys,
     )
